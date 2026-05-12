@@ -13,7 +13,7 @@ const shots = [
   },
   {
     alt: "Moto custom tres cuartos trasero",
-    src: "https://images.unsplash.com/photo-1609630875171-b132b1d2ccf5?w=800&q=80",
+    src: "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=800&q=80",
   },
 ];
 
